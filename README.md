@@ -45,7 +45,7 @@ C04 comprueba E05 y C05 comprueba E06 frente a estos contratos. Las entradas E02
 app/          Aplicación (un solo archivo HTML)
 material/     Tarea, reglas pedagógicas y seis casos de prueba (CP1–CP6)
 prompts/      Instrucciones enviadas al servicio de IA por C04 y C05
-resultados/   Evidencia de las 18 ejecuciones (6 casos × 3 ejecuciones)
+
 ```
 
 ## Casos
