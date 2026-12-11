@@ -66,7 +66,7 @@ Las respuestas de un servicio de IA pueden variar entre ejecuciones y entre vers
 
 ## Cómo citar
 
-Guevara Balarezo, V. (2026). *Prueba de concepto de C04 y C05 de una arquitectura de referencia basada en IA para retroalimentación adaptativa* [Software y datos]. Zenodo. https://doi.org/[DOI]
+Guevara Balarezo, V. (2026). *Prueba de concepto de C04 y C05 de una arquitectura de referencia basada en IA para retroalimentación adaptativa* 
 
 ## Licencia
 
