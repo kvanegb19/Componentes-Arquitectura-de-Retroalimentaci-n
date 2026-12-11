@@ -1,0 +1,50 @@
+{
+  "asignatura": "Algoritmos y Estructura de Datos",
+  "periodo": "2023A",
+  "tarea": "Ejercicio 2. Registro de calificaciones – Diccionarios",
+  "enunciado": "Un docente necesita administrar las calificaciones de sus estudiantes. Cada estudiante tiene un nombre y una calificación sobre 20 puntos. Desarrolle un programa en Python utilizando el diccionario calificaciones = {\"Ana\": 18, \"Carlos\": 12, \"Maria\": 16, \"Pedro\": 9, \"Lucia\": 14}. El programa deberá: a) recorrer el diccionario y mostrar todos los estudiantes con sus calificaciones; b) solicitar el nombre y la calificación de un nuevo estudiante e incorporarlo al diccionario; c) solicitar el nombre de un estudiante y una nueva calificación para actualizar su registro, verificando previamente su existencia; d) solicitar el nombre de un estudiante y eliminarlo del diccionario, verificando previamente su existencia; e) mostrar únicamente los estudiantes cuya calificación sea menor a 14 puntos; f) calcular y mostrar el promedio general de las calificaciones registradas.",
+  "criterios": [
+    {
+      "id": "CR1",
+      "descripcion": "a) Recorrido y visualización: recorre el diccionario y muestra cada estudiante con su calificación",
+      "puntajeMaximo": 0.1
+    },
+    {
+      "id": "CR2",
+      "descripcion": "b) Incorporación de un estudiante: solicita nombre y calificación, convierte la calificación a número y agrega la nueva clave",
+      "puntajeMaximo": 0.1
+    },
+    {
+      "id": "CR3",
+      "descripcion": "c) Actualización con verificación: verifica que el estudiante exista antes de actualizar su calificación e informa si no existe",
+      "puntajeMaximo": 0.2
+    },
+    {
+      "id": "CR4",
+      "descripcion": "d) Eliminación con verificación: verifica que el estudiante exista antes de eliminarlo e informa si no existe",
+      "puntajeMaximo": 0.2
+    },
+    {
+      "id": "CR5",
+      "descripcion": "e) Filtrado: muestra solo los estudiantes con calificación menor a 14 puntos",
+      "puntajeMaximo": 0.2
+    },
+    {
+      "id": "CR6",
+      "descripcion": "f) Promedio general: calcula y muestra el promedio con las calificaciones vigentes del diccionario",
+      "puntajeMaximo": 0.2
+    }
+  ],
+  "desempenoReferencia": "Un programa que ejecuta las seis operaciones sobre el mismo diccionario: recorre los pares nombre–calificación, lee datos del usuario y convierte la calificación a número, agrega y actualiza claves, verifica la existencia de la clave antes de actualizar o eliminar e informa cuando no existe, filtra por la condición de menor a 14 y calcula el promedio con los valores vigentes del diccionario.",
+  "conceptos": [
+    "diccionarios (claves y valores)",
+    "recorrido con for e items()",
+    "entrada de datos y conversión de tipos",
+    "inserción y actualización de claves",
+    "verificación de existencia con in",
+    "eliminación con del o pop",
+    "filtrado con condicionales",
+    "promedio con sum() y len()"
+  ],
+  "escala": "Puntaje total sobre 1,0 (equivale a 20 puntos); nota mínima de aprobación 14/20. Niveles: bajo < 0,7; medio 0,7–0,8; alto 0,9–1,0."
+}

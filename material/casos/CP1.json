@@ -1,0 +1,89 @@
+{
+  "caso": "CP1",
+  "nivel": "bajo",
+  "calificacion": "0,1 (2/20)",
+  "E03": {
+    "puntajeTotal": 0.1,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Recorre el diccionario y muestra cada estudiante con su calificación"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0,
+        "observacion": "Solicita los datos, pero no los asigna a variables ni agrega la clave"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0,
+        "observacion": "No actualiza la calificación"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0,
+        "observacion": "No elimina al estudiante"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0,
+        "observacion": "No implementa el filtrado"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0,
+        "observacion": "No calcula el promedio"
+      }
+    ],
+    "errores": [
+      {
+        "criterio": "CR2",
+        "descripcion": "La entrada de datos se solicita, pero su valor no se asigna a una variable, por lo que no se incorpora al diccionario",
+        "concepto": "entrada de datos e inserción de claves"
+      },
+      {
+        "criterio": "CR3",
+        "descripcion": "No se actualiza la calificación del estudiante",
+        "concepto": "actualización de claves y verificación de existencia con in"
+      },
+      {
+        "criterio": "CR4",
+        "descripcion": "No se elimina al estudiante",
+        "concepto": "eliminación con del o pop"
+      },
+      {
+        "criterio": "CR5",
+        "descripcion": "Falta el filtrado de calificaciones menores a 14",
+        "concepto": "filtrado con condicionales"
+      },
+      {
+        "criterio": "CR6",
+        "descripcion": "Falta el cálculo del promedio",
+        "concepto": "promedio con sum() y len()"
+      }
+    ],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "no disponible",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "tarea",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "andamiaje",
+      "accionable"
+    ],
+    "atributos": {
+      "detalle": "alto",
+      "longitud": "breve",
+      "usoError": true,
+      "personalizacion": "baja"
+    }
+  }
+}

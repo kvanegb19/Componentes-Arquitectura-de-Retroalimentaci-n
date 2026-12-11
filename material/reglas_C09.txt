@@ -1,0 +1,8 @@
+R01 (RP01) La estrategia aborda la meta (criterio de la rúbrica), la situación actual (desempeño y errores del análisis) y el siguiente paso. Su nivel es tarea, proceso o autorregulación; nunca la persona.
+R02 (RP02) La ayuda se gradúa según el nivel de desempeño. Bajo: nivel tarea, orientación de andamiaje y accionable, detalle alto. Medio: nivel proceso, orientación accionable y dialógica, detalle medio. Alto: nivel autorregulación, orientación dialógica, detalle bajo.
+R03 (RP03) La cantidad de información se regula según el estado del estudiante. Desempeño bajo: longitud breve y como máximo dos errores prioritarios. Desempeño medio: longitud media. Desempeño alto: longitud breve. Si el estado afectivo disponible es negativo, la longitud es breve.
+R04 (RP04) El tipo es elaborado. No se usa el tipo respuesta correcta y el mensaje no entrega la solución completa.
+R05 (RP05) Desempeño medio y alto: la orientación incluye la dimensión dialógica, con una pregunta de autoevaluación o planificación. Desempeño bajo: la orientación incluye la dimensión accionable, con un siguiente paso concreto.
+R06 (Personalización) Baja si el estado del estudiante (E04) no tiene atributos disponibles; media si tiene uno; alta si tiene dos o más.
+R07 (Uso del error y momento) Se usa explícitamente el error cuando el análisis registra errores. El momento de entrega es inmediato.
+ Niveles de desempeño según el puntaje total: bajo < 0,7; medio 0,7–0,8; alto 0,9–1,0.

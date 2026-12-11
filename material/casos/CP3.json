@@ -1,0 +1,79 @@
+{
+  "caso": "CP3",
+  "nivel": "medio",
+  "calificacion": "0,7 (14/20)",
+  "E03": {
+    "puntajeTotal": 0.7,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0,
+        "observacion": "No convierte la calificación ingresada a número"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0.1,
+        "observacion": "Verifica la existencia, pero actualiza aunque el estudiante no exista"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0.1,
+        "observacion": "Verifica la existencia, pero elimina aunque el estudiante no exista"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      }
+    ],
+    "errores": [
+      {
+        "criterio": "CR3",
+        "descripcion": "Informa si el estudiante existe, pero la actualización se ejecuta fuera de la condición",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR4",
+        "descripcion": "Informa si el estudiante existe, pero la eliminación se ejecuta fuera de la condición",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR2",
+        "descripcion": "La calificación ingresada no se convierte a número",
+        "concepto": "entrada de datos y conversión de tipos"
+      }
+    ],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "no disponible",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "proceso",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "accionable",
+      "dialogica"
+    ],
+    "atributos": {
+      "detalle": "medio",
+      "longitud": "media",
+      "usoError": true,
+      "personalizacion": "baja"
+    }
+  }
+}

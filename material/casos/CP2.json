@@ -1,0 +1,84 @@
+{
+  "caso": "CP2",
+  "nivel": "bajo",
+  "calificacion": "0,6 (12/20)",
+  "E03": {
+    "puntajeTotal": 0.6,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0.1,
+        "observacion": "Actualiza sin verificar la existencia del estudiante"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0.1,
+        "observacion": "Elimina sin verificar la existencia del estudiante"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0.1,
+        "observacion": "Filtra con menor o igual a 14"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0.1,
+        "observacion": "Divide siempre entre 5"
+      }
+    ],
+    "errores": [
+      {
+        "criterio": "CR3",
+        "descripcion": "Actualiza la calificación sin verificar que el estudiante exista",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR4",
+        "descripcion": "Elimina sin verificar que el estudiante exista",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR6",
+        "descripcion": "El promedio divide siempre entre 5, no entre la cantidad vigente de estudiantes",
+        "concepto": "promedio con sum() y len()"
+      },
+      {
+        "criterio": "CR5",
+        "descripcion": "El filtro usa menor o igual a 14 en lugar de menor a 14",
+        "concepto": "filtrado con condicionales"
+      }
+    ],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "Ejercicio 1. Metro de Quito – Listas enlazadas (2023A): 0,3/1 (6/20)",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "tarea",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "andamiaje",
+      "accionable"
+    ],
+    "atributos": {
+      "detalle": "alto",
+      "longitud": "breve",
+      "usoError": true,
+      "personalizacion": "media"
+    }
+  }
+}

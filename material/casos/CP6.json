@@ -1,0 +1,62 @@
+{
+  "caso": "CP6",
+  "nivel": "alto",
+  "calificacion": "1,0 (20/20)",
+  "E03": {
+    "puntajeTotal": 1,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      }
+    ],
+    "errores": [],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "Ejercicio 1. Metro de Quito – Listas enlazadas (2023A): 0,2/1 (4/20)",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "autorregulacion",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "dialogica"
+    ],
+    "atributos": {
+      "detalle": "bajo",
+      "longitud": "breve",
+      "usoError": false,
+      "personalizacion": "media"
+    }
+  }
+}

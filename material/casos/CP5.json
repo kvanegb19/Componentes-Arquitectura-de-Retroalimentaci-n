@@ -1,0 +1,73 @@
+{
+  "caso": "CP5",
+  "nivel": "alto",
+  "calificacion": "0,9 (18/20)",
+  "E03": {
+    "puntajeTotal": 0.9,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0.1,
+        "observacion": "El promedio usa una variable mal escrita y la división entera"
+      }
+    ],
+    "errores": [
+      {
+        "criterio": "CR6",
+        "descripcion": "El cálculo del promedio usa una variable con el nombre mal escrito",
+        "concepto": "promedio con sum() y len()"
+      },
+      {
+        "criterio": "CR6",
+        "descripcion": "El promedio usa la división entera (//) en lugar de la división real (/)",
+        "concepto": "promedio con sum() y len()"
+      }
+    ],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "no disponible",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "autorregulacion",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "dialogica"
+    ],
+    "atributos": {
+      "detalle": "bajo",
+      "longitud": "breve",
+      "usoError": true,
+      "personalizacion": "baja"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si utiliza este material, cítelo de la siguiente forma."
+title: "Prueba de concepto de C04 y C05 de una arquitectura de referencia basada en IA para retroalimentación adaptativa"
+authors:
+  - family-names: "Guevara Balarezo"
+    given-names: "Vanessa"
+    affiliation: "Universidad Americana de Europa (UNADE)"
+    email: "vanessa.guevara@unade.edu.mx"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"

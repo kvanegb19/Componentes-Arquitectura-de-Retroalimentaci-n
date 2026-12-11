@@ -1,0 +1,79 @@
+{
+  "caso": "CP4",
+  "nivel": "medio",
+  "calificacion": "0,8 (16/20)",
+  "E03": {
+    "puntajeTotal": 0.8,
+    "desempenoPorCriterio": [
+      {
+        "criterio": "CR1",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR2",
+        "puntaje": 0.1,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR3",
+        "puntaje": 0.1,
+        "observacion": "La verificación usa la última clave de un recorrido anterior y la actualización no depende de ella"
+      },
+      {
+        "criterio": "CR4",
+        "puntaje": 0.1,
+        "observacion": "La verificación usa la última clave de un recorrido anterior y la eliminación no depende de ella"
+      },
+      {
+        "criterio": "CR5",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      },
+      {
+        "criterio": "CR6",
+        "puntaje": 0.2,
+        "observacion": "Correcto"
+      }
+    ],
+    "errores": [
+      {
+        "criterio": "CR3",
+        "descripcion": "La existencia se verifica contra la última clave de un recorrido anterior, no contra el diccionario",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR3",
+        "descripcion": "La actualización se ejecuta sin depender de la verificación",
+        "concepto": "verificación de existencia con in"
+      },
+      {
+        "criterio": "CR4",
+        "descripcion": "La eliminación se ejecuta sin depender de la verificación",
+        "concepto": "eliminación con del o pop"
+      }
+    ],
+    "confianza": 1
+  },
+  "E04": {
+    "perfil": "no disponible",
+    "conocimientoPrevio": "Ejercicio 1. Metro de Quito – Listas enlazadas (2023A): 0,4/1 (8/20)",
+    "estadoAfectivo": "no disponible",
+    "progreso": "no disponible"
+  },
+  "decisionEsperada": {
+    "nivel": "proceso",
+    "tipo": "elaborada",
+    "orientacion": [
+      "formativa",
+      "accionable",
+      "dialogica"
+    ],
+    "atributos": {
+      "detalle": "medio",
+      "longitud": "media",
+      "usoError": true,
+      "personalizacion": "media"
+    }
+  }
+}
